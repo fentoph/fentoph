@@ -635,7 +635,7 @@ export const HomePage: React.FC<HomePageProps> = () => {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <a
-              href="https://fentophid.vercel.app/signup"
+              href="https://fentophid.wasmer.app/signup"
               className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-bold text-xs sm:text-sm shadow-xl transition-all active:scale-95 flex items-center justify-center gap-2"
             >
               <span>Yangi Fentoph ID Ochish</span>

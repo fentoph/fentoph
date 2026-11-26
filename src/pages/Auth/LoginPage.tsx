@@ -171,7 +171,7 @@ export const LoginPage: React.FC = () => {
                   Rasmiy SSO Autentifikatsiya
                 </span>
               </div>
-              <span className="text-[10px] font-mono text-slate-400">fentophid.vercel.app</span>
+              <span className="text-[10px] font-mono text-slate-400">fentophid.wasmer.app</span>
             </div>
 
             <button
@@ -394,7 +394,7 @@ export const LoginPage: React.FC = () => {
         <div className="text-center text-xs text-slate-400">
           Fentoph hisobingiz yo'qmi?{' '}
           <a
-            href="https://fentophid.vercel.app/signup"
+            href="https://fentophid.wasmer.app/signup"
             className="text-cyan-400 font-bold hover:underline"
           >
             Yangi Fentoph ID ochish

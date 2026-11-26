@@ -7,7 +7,7 @@ export const RegisterPage: React.FC = () => {
 
   useEffect(() => {
     // Immediately redirect to official Fentoph ID signup portal
-    window.location.href = 'https://fentophid.vercel.app/signup';
+    window.location.href = 'https://fentophid.wasmer.app/signup';
   }, []);
 
   return (
@@ -30,7 +30,7 @@ export const RegisterPage: React.FC = () => {
             Yangi Hisob Ochish
           </h2>
           <p className="text-xs text-slate-300 leading-relaxed">
-            Siz rasmiy Fentoph ID ro'yxatdan o'tish markaziga (<span className="text-cyan-400 font-mono">fentophid.vercel.app/signup</span>) yo'naltirilmoqdasiz...
+            Siz rasmiy Fentoph ID ro'yxatdan o'tish markaziga (<span className="text-cyan-400 font-mono">fentophid.wasmer.app/signup</span>) yo'naltirilmoqdasiz...
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export const RegisterPage: React.FC = () => {
 
         <div className="pt-2 space-y-3">
           <a
-            href="https://fentophid.vercel.app/signup"
+            href="https://fentophid.wasmer.app/signup"
             className="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-bold text-xs sm:text-sm shadow-xl shadow-cyan-500/25 transition-all flex items-center justify-center gap-2 group"
           >
             <span>Fentoph ID Ochishga O'tish</span>

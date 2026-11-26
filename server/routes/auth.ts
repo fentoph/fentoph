@@ -347,7 +347,7 @@ authRouter.post('/fentoph-id', rateLimiter(60000, 15), async (req, res) => {
     }
 
     // Exchange code for token with Fentoph ID Identity Server
-    const tokenResponse = await fetch('https://fentophid.vercel.app/api/oauth/token', {
+    const tokenResponse = await fetch('https://fentophid.wasmer.app/api/oauth/token', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -368,7 +368,7 @@ authRouter.post('/fentoph-id', rateLimiter(60000, 15), async (req, res) => {
     }
 
     // Retrieve user profile from Fentoph ID
-    const userinfoResponse = await fetch('https://fentophid.vercel.app/api/oauth/userinfo', {
+    const userinfoResponse = await fetch('https://fentophid.wasmer.app/api/oauth/userinfo', {
       headers: { Authorization: `Bearer ${tokenData.access_token}` },
     });
 

@@ -1,9 +1,9 @@
 /**
- * Fentoph ID (fentophid.vercel.app) OAuth 2.0 / OpenID Connect Client
+ * Fentoph ID (fentophid.wasmer.app) OAuth 2.0 / OpenID Connect Client
  * Implements Authorization Code Flow with PKCE (RFC 7636)
  */
 
-export const FENTOPH_ID_ISSUER = 'https://fentophid.vercel.app';
+export const FENTOPH_ID_ISSUER = 'https://fentophid.wasmer.app';
 export const FENTOPH_ID_CLIENT_ID = 'fentoph_corporate_portal';
 export const FENTOPH_ID_SCOPE = 'openid profile email';
 

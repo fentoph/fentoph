@@ -233,7 +233,7 @@ export const apiClient = {
 
   // Corporate Fentoph ID Guarded Authentication
   verifyCorporateFentophId: async (identifier: string, password: string) => {
-    const res = await fetch('https://fentophid.vercel.app/api/auth/verify-corporate', {
+    const res = await fetch('https://fentophid.wasmer.app/api/auth/verify-corporate', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

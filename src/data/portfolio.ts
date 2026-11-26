@@ -166,7 +166,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     badge: 'Infratuzilma',
     status: 'Ecosystem Core',
     year: '2026',
-    overview: 'Fentoph ID (`fentophid.vercel.app`) butun Fentoph ekotizimini yagona raqamli pasport bilan ta\'minlaydi. 1-Click SSO orqali foydalanuvchilar Finilya, EskiBozor, Fsent va korporativ portallarga bir zumda xavfsiz ulanadi.',
+    overview: 'Fentoph ID (`fentophid.wasmer.app`) butun Fentoph ekotizimini yagona raqamli pasport bilan ta\'minlaydi. 1-Click SSO orqali foydalanuvchilar Finilya, EskiBozor, Fsent va korporativ portallarga bir zumda xavfsiz ulanadi.',
     problem: 'Har bir alohida platforma uchun yangi hisob ochish, parollarni eslab qolish va alohida sessiyalarni boshqarish foydalanuvchi tajribasini yomonlashtirib, xavfsizlik teshiklarini keltirib chiqarar edi.',
     solution: 'OAuth 2.0 va OpenID Connect (OIDC) protokollari bilan jihozlangan, SHA-256 PKCE (`S256`) bilan himoyalangan va 2FA (TOTP) qo\'llab-quvvatlovchi zamonaviy identitet serveri yaratildi.',
     architecture: [
@@ -185,7 +185,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80',
     accentColor: 'from-cyan-500 to-blue-600',
     accentBg: 'rgba(6, 182, 212, 0.15)',
-    liveUrl: 'https://fentophid.vercel.app',
+    liveUrl: 'https://fentophid.wasmer.app',
     docsUrl: '/docs/fentoph-id-sso',
     featured: true
   }
