@@ -37,7 +37,7 @@ const defaultDevOrigins = ['http://localhost:5173', 'http://127.0.0.1:5173', 'ht
 const allowedOrigins = allowedOriginsEnv 
   ? allowedOriginsEnv.split(',').map(o => o.trim()).filter(Boolean)
   : (isProd 
-      ? ['https://fentoph.com', 'https://app.fentoph.com', 'https://admin.fentoph.com'] 
+      ? ['https://fentoph.com', 'https://app.fentoph.com', 'https://admin.fentoph.com', 'https://fentoph.wasmer.app', 'https://fentoph.vercel.app'] 
       : defaultDevOrigins);
 
 app.use(cors({

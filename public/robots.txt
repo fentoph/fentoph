@@ -6,5 +6,6 @@ Disallow: /verify-email
 Disallow: /forgot-password
 Disallow: /api/
 
+Sitemap: https://fentoph.wasmer.app/sitemap.xml
 Sitemap: https://fentoph.vercel.app/sitemap.xml
 Sitemap: https://fentoph.com/sitemap.xml

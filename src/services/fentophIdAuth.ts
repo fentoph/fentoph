@@ -14,7 +14,7 @@ export function getFentophIdRedirectUri(): string {
   if (typeof window !== 'undefined') {
     return `${window.location.origin}/auth/fentoph-callback`;
   }
-  return 'https://fentoph.vercel.app/auth/fentoph-callback';
+  return 'https://fentoph.wasmer.app/auth/fentoph-callback';
 }
 
 /**
